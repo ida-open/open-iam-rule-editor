@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img">
+<title>Funktionstrennung – statischer Entwurf</title>
+<rect width="1440" height="900" fill="#101722"/>
+<rect x="0" y="0" width="1440" height="66" rx="0" fill="#192536" stroke="none"/>
+<text x="24" y="40" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#e6edf5">OPEN IAM  /  Rule Editor</text>
+<text x="465" y="40" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#a9bdd3">onboarding  ·  1.0.0  ·  Lokaler Entwurf</text>
+<rect x="1120" y="15" width="140" height="36" rx="6" fill="#29415c" stroke="none"/>
+<text x="1135" y="39" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Validieren</text>
+<rect x="1270" y="15" width="145" height="36" rx="6" fill="#2764a5" stroke="none"/>
+<text x="1300" y="39" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Export</text>
+<rect x="0" y="66" width="250" height="794" rx="0" fill="#172230" stroke="none"/>
+<text x="20" y="103" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#9fb5cd">ARBEITSBEREICH</text>
+<text x="22" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Regelpakete</text>
+<text x="22" y="177" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Paketrahmen</text>
+<text x="22" y="219" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Typkatalog</text>
+<text x="22" y="261" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Regeln</text>
+<text x="22" y="303" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Ausdrücke</text>
+<text x="22" y="345" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Prozesse</text>
+<rect x="8" y="363" width="234" height="36" rx="5" fill="#294967" stroke="none"/>
+<text x="22" y="387" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Funktionstrennung</text>
+<text x="22" y="429" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Policies / Prüffälle</text>
+<text x="22" y="471" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">JSON</text>
+<text x="22" y="513" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Validierung</text>
+<text x="22" y="555" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Versionen</text>
+<text x="22" y="597" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Freigabe</text>
+<text x="22" y="639" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Arbeitsbereich</text>
+<rect x="250" y="66" width="880" height="54" rx="0" fill="#202e40" stroke="none"/>
+<text x="275" y="99" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#e6edf5">Funktionstrennung</text>
+<text x="275" y="155" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#a9bdd3">LH-FA-09</text>
+<rect x="1130" y="66" width="310" height="794" rx="0" fill="#172230" stroke="none"/>
+<text x="1150" y="105" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#9fb5cd">EIGENSCHAFTEN</text>
+<text x="1150" y="150" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Mindestens zwei Rollen</text>
+<text x="1150" y="205" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Rollen-IDs aus Katalog</text>
+<text x="1150" y="260" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Beispielwerte illustrativ</text>
+<rect x="275" y="185" width="830" height="57" rx="6" fill="#1c2a3a" stroke="#33475e"/>
+<text x="292" y="208" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#a9bdd3">sodRuleId</text>
+<text x="560" y="219" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#e6edf5">finance_conflict</text>
+<rect x="275" y="253" width="830" height="57" rx="6" fill="#1c2a3a" stroke="#33475e"/>
+<text x="292" y="276" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#a9bdd3">roleIds</text>
+<text x="560" y="287" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#e6edf5">Rolle A · Rolle B</text>
+<rect x="275" y="321" width="830" height="57" rx="6" fill="#1c2a3a" stroke="#33475e"/>
+<text x="292" y="344" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#a9bdd3">rationale</text>
+<text x="560" y="355" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#e6edf5">Begründung des Konflikts</text>
+<rect x="250" y="690" width="880" height="170" rx="0" fill="#172230" stroke="none"/>
+<text x="275" y="725" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e6edf5">Probleme  |  Validierung  |  Ausgabe</text>
+<text x="275" y="762" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#a9bdd3">Lokale Vorschau · keine ausgeführte Kernprüfung</text>
+<rect x="0" y="860" width="1440" height="40" rx="0" fill="#203b56" stroke="none"/>
+<text x="20" y="885" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Standalone   |   Lokaler Entwurf   |   Statischer Designentwurf</text>
+</svg>

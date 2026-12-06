@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img">
+<title>Ausdruck: display_name – statischer Entwurf</title>
+<rect width="1440" height="900" fill="#101722"/>
+<rect x="0" y="0" width="1440" height="66" rx="0" fill="#192536" stroke="none"/>
+<text x="24" y="40" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#e6edf5">OPEN IAM  /  Rule Editor</text>
+<text x="465" y="40" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#a9bdd3">onboarding  ·  1.0.0  ·  Lokaler Entwurf</text>
+<rect x="1120" y="15" width="140" height="36" rx="6" fill="#29415c" stroke="none"/>
+<text x="1135" y="39" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Validieren</text>
+<rect x="1270" y="15" width="145" height="36" rx="6" fill="#2764a5" stroke="none"/>
+<text x="1300" y="39" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Export</text>
+<rect x="0" y="66" width="250" height="794" rx="0" fill="#172230" stroke="none"/>
+<text x="20" y="103" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#9fb5cd">ARBEITSBEREICH</text>
+<text x="22" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Regelpakete</text>
+<text x="22" y="177" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Paketrahmen</text>
+<text x="22" y="219" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Typkatalog</text>
+<text x="22" y="261" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Regeln</text>
+<rect x="8" y="279" width="234" height="36" rx="5" fill="#294967" stroke="none"/>
+<text x="22" y="303" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Ausdrücke</text>
+<text x="22" y="345" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Prozesse</text>
+<text x="22" y="387" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Funktionstrennung</text>
+<text x="22" y="429" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Policies / Prüffälle</text>
+<text x="22" y="471" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">JSON</text>
+<text x="22" y="513" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Validierung</text>
+<text x="22" y="555" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Versionen</text>
+<text x="22" y="597" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Freigabe</text>
+<text x="22" y="639" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#e6edf5">Arbeitsbereich</text>
+<rect x="250" y="66" width="880" height="54" rx="0" fill="#202e40" stroke="none"/>
+<text x="275" y="99" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#e6edf5">Ausdruck: display_name</text>
+<text x="275" y="155" font-family="system-ui, sans-serif" font-size="13" font-weight="400" fill="#a9bdd3">LH-FA-03, 12</text>
+<rect x="1130" y="66" width="310" height="794" rx="0" fill="#172230" stroke="none"/>
+<text x="1150" y="105" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#9fb5cd">EIGENSCHAFTEN</text>
+<text x="1150" y="150" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Operatoren nach Typ</text>
+<text x="1150" y="205" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Relationspfad auswählen</text>
+<text x="1150" y="260" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Tiefe: 2 / 32</text>
+<rect x="310" y="195" width="760" height="65" rx="8" fill="#20364d" stroke="#6597c6"/>
+<text x="330" y="234" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#e6edf5">concat  →  TEXT</text>
+<path d="M690 260 V285 H440 V320" stroke="#82b8ee" fill="none" stroke-width="2"/>
+<rect x="330" y="320" width="225" height="95" rx="8" fill="#20364d" stroke="#6597c6"/>
+<text x="342" y="350" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#e6edf5">attr · resource</text>
+<text x="342" y="382" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#b5cce4">x_given_name</text>
+<path d="M690 260 V285 H685 V320" stroke="#82b8ee" fill="none" stroke-width="2"/>
+<rect x="575" y="320" width="225" height="95" rx="8" fill="#20364d" stroke="#6597c6"/>
+<text x="587" y="350" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#e6edf5">literal · TEXT</text>
+<text x="587" y="382" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#b5cce4">&quot; &quot;</text>
+<path d="M690 260 V285 H930 V320" stroke="#82b8ee" fill="none" stroke-width="2"/>
+<rect x="820" y="320" width="225" height="95" rx="8" fill="#20364d" stroke="#6597c6"/>
+<text x="832" y="350" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#e6edf5">attr · resource</text>
+<text x="832" y="382" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#b5cce4">x_family_name</text>
+<rect x="250" y="690" width="880" height="170" rx="0" fill="#172230" stroke="none"/>
+<text x="275" y="725" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e6edf5">Probleme  |  Validierung  |  Ausgabe</text>
+<text x="275" y="762" font-family="system-ui, sans-serif" font-size="15" font-weight="400" fill="#a9bdd3">Lokale Vorschau · keine ausgeführte Kernprüfung</text>
+<rect x="0" y="860" width="1440" height="40" rx="0" fill="#203b56" stroke="none"/>
+<text x="20" y="885" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="#e6edf5">Standalone   |   Lokaler Entwurf   |   Statischer Designentwurf</text>
+</svg>
